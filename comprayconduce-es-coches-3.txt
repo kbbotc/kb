@@ -1,4 +1,4 @@
-Información actualizada el 31/12/2026.
+Información actualizada el 01/01/2027.
 
 Coches en venta, parte 3 de 3. Cada línea es un coche: si es de ocasión o km 0, sus datos, precio, sede, teléfono, referencia y la dirección de su ficha.
 
